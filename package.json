@@ -1,0 +1,33 @@
+{
+  "name": "amazon-product-search-react",
+  "version": "1.0.0",
+  "private": false,
+  "description": "React + Vite Amazon product search page powered by the GCrawl AI Amazon scraper API. Search Amazon India (and other domains), filter organic results, ads, sponsored brands, related searches and more.",
+  "keywords": [
+    "amazon scraper",
+    "amazon product search",
+    "amazon api",
+    "react",
+    "vite",
+    "gcrawl",
+    "amazon india",
+    "web scraping",
+    "price tracker",
+    "e-commerce"
+  ],
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "vite": "^5.4.0"
+  },
+  "license": "MIT"
+}
