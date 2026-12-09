@@ -5,11 +5,90 @@
   <meta charset="UTF-8" />
   <meta name="referrer" content="no-referrer" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Amazon Product Search | React Amazon Scraper API Demo</title>
+  <title>Amazon Data Extraction &amp; Product Search Platform — Amazon Scraper API | GcrawlAI</title>
   <meta name="description"
-    content="Search Amazon India products with a React + Vite app using the GCrawl AI Amazon scraper API. View prices, discounts, ratings, sponsored ads, related searches and more." />
+    content="Real-time Amazon Product Search &amp; Data Extraction Platform powered by GcrawlAI Amazon Scraper API. Extract ASINs, live prices, MRP discounts, star ratings, sponsored ads, filters, and related searches across Amazon India, US, UK, DE, AE &amp; CA." />
   <meta name="keywords"
-    content="amazon scraper, amazon product search, amazon api, react amazon search, amazon india scraper, price comparison, web scraping api" />
+    content="amazon scraper, amazon data extraction, amazon product search api, amazon india scraper, asin price tracker, amazon sponsored ads scraper, amazon ecommerce intelligence, react amazon scraper, gcrawlai" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://github.com/GramosoftAI/Amazon-Scraper-Search" />
+
+  <!-- OpenGraph (GEO / Social Cards) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Amazon Data Extraction &amp; Product Search Platform | GcrawlAI" />
+  <meta property="og:description"
+    content="Extract live Amazon product prices, MRP discounts, ASINs, ratings, reviews, sponsored ads, and filters across 6 global Amazon stores with zero client API key exposure." />
+  <meta property="og:site_name" content="GcrawlAI by Gramosoft Private Limited" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Amazon Data Extraction &amp; Product Search Platform | GcrawlAI" />
+  <meta name="twitter:description"
+    content="Open-source React + Vite Amazon Scraper &amp; Product Search dashboard powered by GcrawlAI API." />
+
+  <!-- Structured Data (AEO / GEO / Schema.org) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Organization",
+        "@id": "https://gcrawlai.com/#organization",
+        "name": "Gramosoft Private Limited",
+        "url": "https://gcrawlai.com/",
+        "brand": {
+          "@type": "Brand",
+          "name": "GcrawlAI"
+        }
+      },
+      {
+        "@type": "SoftwareApplication",
+        "name": "GcrawlAI Amazon Data Extraction & Product Search Platform",
+        "applicationCategory": "DeveloperApplication",
+        "applicationSubCategory": "E-Commerce Data Extraction & Price Monitoring",
+        "operatingSystem": "Web, REST API",
+        "url": "https://github.com/GramosoftAI/Amazon-Scraper-Search",
+        "description": "Open-source React and Vite application connected to the GcrawlAI Amazon Scraper API (POST /gc/api/v1/amazon) for real-time product search, ASIN pricing, MRP discount tracking, sponsored ad auditing, and filter extraction.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD",
+          "description": "50 free API requests per month via GcrawlAI Cloud Console"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How do I scrape Amazon search results with React?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Send a POST request with your keyword, Amazon store domain, and result type to https://gcrawlai.com/gc/api/v1/amazon through a server-side proxy that injects X-API-Key, then render the structured JSON response in React."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is my GcrawlAI API key safe in this React app?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. GCRAWL_API_KEY is stored in .env without a VITE_ prefix and attached server-side by the Vite dev proxy in vite.config.js so it never enters the browser JavaScript bundle."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Which Amazon stores are supported?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Six international storefronts are selectable out of the box: amazon.in, amazon.com, amazon.co.uk, amazon.de, amazon.ae, and amazon.ca."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700;800&display=swap" rel="stylesheet" />
