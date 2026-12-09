@@ -1,17 +1,15 @@
-# GitHub listing (copy and paste)
+# GitHub Listing & SEO/GEO Metadata (Copy & Paste)
 
-Repo name:
-amazon-product-search-react
+**Repository Name:**  
+`Amazon-Scraper-Search`
 
-Short description (About box, under 350 chars):
-React + Vite Amazon product search app using the GCrawl AI scraper API. Search Amazon India and other stores, see prices, discounts, ratings, ads and related searches. API key kept in .env.
+**Short Description (GitHub "About" Box — under 350 chars):**  
+```text
+Amazon Data Extraction & Product Search Platform powered by GcrawlAI API. Extract live ASINs, prices, MRP discounts, star ratings, sponsored ads, filters & related searches across Amazon India, US, UK, DE, AE & CA with zero client key exposure.
+```
 
-Website: your deployed URL (optional)
+**Website URL:**  
+`https://gcrawlai.com`
 
-Topics (add these in the repo settings):
-amazon, amazon-scraper, amazon-api, amazon-india, react, reactjs, vite, web-scraping, scraper-api, price-tracker, price-comparison, ecommerce, product-search, javascript, open-source
-
-Alternate repo names:
-- amazon-scraper-react
-- amazon-price-search-react
-- react-amazon-product-finder
+**GitHub Topics (Add in Repo Settings):**  
+`amazon-scraper`, `amazon-api`, `amazon-product-search`, `amazon-india`, `asin-tracker`, `ecommerce-intelligence`, `price-tracker`, `price-comparison`, `sponsored-ads`, `web-scraping`, `scraper-api`, `mcp`, `ai-agents`, `react`, `vite`, `gcrawlai`, `open-source`

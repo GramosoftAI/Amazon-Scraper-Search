@@ -447,11 +447,13 @@ export default function App() {
             <div><h3>Many stores</h3><p>Amazon India, US, UK, Germany, UAE and Canada through one <code>domain</code> field.</p></div>
           </div>
 
-          <h2>Questions people ask</h2>
-          <details><summary>How do I scrape Amazon search results with React?</summary><p>Post your keyword to a scraper API from a small proxy, then render the JSON. This repo does exactly that with Vite and the GCrawl AI endpoint.</p></details>
-          <details><summary>Is my API key safe?</summary><p>The key lives in <code>.env</code> as <code>GCRAWL_API_KEY</code> and is added by the Vite dev proxy, so it never reaches the browser bundle. Use a serverless function for production.</p></details>
-          <details><summary>Can I track Amazon prices with this?</summary><p>Yes. Save the JSON on a schedule and compare <code>extracted_price</code> over time for each ASIN.</p></details>
-          <details><summary>Does it work for Amazon India?</summary><p>Yes. The default store is amazon.in and prices show in ₹.</p></details>
+          <h2>Frequently asked questions</h2>
+          <details><summary>How do I scrape Amazon search results with React?</summary><p>Post your keyword, store domain, and extraction type to <code>https://gcrawlai.com/gc/api/v1/amazon</code> via a server-side proxy, then render the returned JSON. This app does that out of the box with Vite and the GcrawlAI Amazon API.</p></details>
+          <details><summary>Is my GcrawlAI API key safe from browser exposure?</summary><p>Yes. The key lives in <code>.env</code> as <code>GCRAWL_API_KEY</code> (without a <code>VITE_</code> prefix) and is injected server-side by the Vite dev proxy in <code>vite.config.js</code>, so it never reaches the browser bundle. Use a serverless function for production.</p></details>
+          <details><summary>Which Amazon marketplaces and result types are supported?</summary><p>You can query 6 stores (<code>amazon.in</code>, <code>amazon.com</code>, <code>amazon.co.uk</code>, <code>amazon.de</code>, <code>amazon.ae</code>, <code>amazon.ca</code>) and 9 structured modes including organic results, product ads, sponsored brands, featured products, video results, filters, related searches, and spell check.</p></details>
+          <details><summary>Can I separate Sponsored Ads from Organic Amazon rankings?</summary><p>Yes. Every returned product includes a <code>sponsored</code> flag, and the filter panel lets you hide sponsored listings or isolate sponsored placements in one click.</p></details>
+          <details><summary>Can I track Amazon prices, MRP discounts, and ASINs over time?</summary><p>Yes. Save or download the structured JSON to compare <code>extracted_price</code>, <code>mrp</code>, <code>discount</code>, and ratings over time for each product <code>asin</code>.</p></details>
+          <details><summary>Does it work for Amazon India (₹) out of the box?</summary><p>Yes. The default store is <code>amazon.in</code>, formatting KPIs and price ranges in Indian Rupees (₹).</p></details>
         </section>
       </main>
 

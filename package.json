@@ -1,19 +1,28 @@
 {
-  "name": "amazon-product-search-react",
+  "name": "amazon-scraper-search",
   "version": "1.0.0",
   "private": false,
-  "description": "React + Vite Amazon product search page powered by the GCrawl AI Amazon scraper API. Search Amazon India (and other domains), filter organic results, ads, sponsored brands, related searches and more.",
+  "description": "Amazon Data Extraction & Product Search Platform powered by the GcrawlAI Amazon Scraper API. Search Amazon India and 5 global stores, extract ASINs, prices, MRP discounts, sponsored ads, filters, and related searches.",
+  "homepage": "https://gcrawlai.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/GramosoftAI/Amazon-Scraper-Search.git"
+  },
   "keywords": [
     "amazon scraper",
+    "amazon data extraction",
     "amazon product search",
     "amazon api",
+    "amazon india scraper",
+    "asin tracker",
+    "price tracker",
+    "ecommerce intelligence",
+    "sponsored ads scraper",
     "react",
     "vite",
-    "gcrawl",
-    "amazon india",
+    "gcrawlai",
     "web scraping",
-    "price tracker",
-    "e-commerce"
+    "mcp"
   ],
   "type": "module",
   "scripts": {
