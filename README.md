@@ -18,11 +18,14 @@
   <a href="https://gcrawlai.com" target="_blank">
     <img src="https://img.shields.io/badge/GcrawlAI-Official_Platform-008080?style=for-the-badge&logo=googlechrome&logoColor=white" alt="GcrawlAI Website">
   </a>
-  <a href="https://gcrawlai.com/console" target="_blank">
-    <img src="https://img.shields.io/badge/Cloud_Console-50_Free_Requests-2563eb?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Cloud Console">
+  <a href="https://gcrawlai.com/playground" target="_blank">
+    <img src="https://img.shields.io/badge/Playground-50_Free_Requests-2563eb?style=for-the-badge&logo=googlecloud&logoColor=white" alt="Interactive Playground">
   </a>
   <a href="https://gcrawlai.com/docs" target="_blank">
     <img src="https://img.shields.io/badge/API_Docs-Amazon_Scraper-15803d?style=for-the-badge&logo=swagger&logoColor=white" alt="API Documentation">
+  </a>
+  <a href="https://gcrawlai.com/guide/documentation" target="_blank">
+    <img src="https://img.shields.io/badge/Help_Center-User_Guides-teal?style=for-the-badge&logo=bookstack&logoColor=white" alt="User Guides">
   </a>
   <a href="https://github.com/GramosoftAI/Amazon-Scraper-Search/stargazers">
     <img src="https://img.shields.io/github/stars/GramosoftAI/Amazon-Scraper-Search?style=for-the-badge&logo=github&color=gold" alt="GitHub Stars">
@@ -394,8 +397,11 @@ Pull requests are welcome! Great contribution ideas include multi-page paginatio
 
 ### Official GcrawlAI Ecosystem
 * **GcrawlAI Platform**: [https://gcrawlai.com](https://gcrawlai.com)
+* **Interactive Playground**: [https://gcrawlai.com/playground](https://gcrawlai.com/playground)
 * **Cloud Console & API Keys**: [https://gcrawlai.com/console](https://gcrawlai.com/console)
 * **API Documentation**: [https://gcrawlai.com/docs](https://gcrawlai.com/docs)
+* **User Guides & Help Center**: [https://gcrawlai.com/guide/documentation](https://gcrawlai.com/guide/documentation)
+* **Contact & Support**: [https://gcrawlai.com/contact-us](https://gcrawlai.com/contact-us)
 * **Core Open-Source Engine**: [GramosoftAI/GcrawlAI](https://github.com/GramosoftAI/GcrawlAI)
 * **Google Maps Data Extraction Platform**: [GramosoftAI/Local-Business-Data-Intelligence](https://github.com/GramosoftAI/Local-Business-Data-Intelligence)
 * **Google Flights Data Extraction**: [GramosoftAI/Flight-Price-Intelligence](https://github.com/GramosoftAI/Flight-Price-Intelligence)
